@@ -1,14 +1,42 @@
+# Python
+venv/
 venv
+a2a-venv/
 a2a-venv
 .venv
-node_modules
-vendor
-__pycache__
+__pycache__/
 *.pyc
-.env
+
+# Node
+node_modules/
+node_modules
+npm-debug.log*
 *.log
+
+# PHP / Composer
+vendor/
+vendor
+composer-setup.php
+
+# Secrets & local config
 config.php
 connection.php
+.env
+*.sql
+*.db
+*.sqlite
+
+# Debug / test junk
 phpinfo.php
 info.php
-composer-setup.php
+test.php
+test_connection.php
+test_php.php
+test_setup.py
+whoami.php
+
+# OS / editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
