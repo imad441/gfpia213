@@ -1,0 +1,14 @@
+venv
+a2a-venv
+.venv
+node_modules
+vendor
+__pycache__
+*.pyc
+.env
+*.log
+config.php
+connection.php
+phpinfo.php
+info.php
+composer-setup.php

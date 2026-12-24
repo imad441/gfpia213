@@ -1,0 +1,83 @@
+# Structure du projet
+
+```
+.
+├── assign_teacher.php
+├── assign_teacher_room.php
+├── chatbot1.py
+├── chatbot3.py
+├── chatbot4.py
+├── chatbot_enhanced.py
+├── chatbot.py
+├── composer.json
+├── composer.lock
+├── dashboard.php
+├── dash.php
+├── delete_group_members.php
+├── delete_group.php
+├── delete_room.php
+├── delete_schedule.php
+├── delete_subject.php
+├── delete_teacher.php
+├── delete_teacher_room_assignment.php
+├── delete_teacher_subject.php
+├── delete_user.php
+├── edit_room.php
+├── edit_user.php
+├── erd.pdf
+├── export_data.php
+├── footer.php
+├── form_assign_teacher.php
+├── form_assign_teacher_room.php
+├── form_assign_teacher_subject.php
+├── form_group_members.php
+├── form_group.php
+├── form_room.php
+├── form_schedule1.php
+├── form_schedule.php
+├── form_subject.php
+├── form_teacher.php
+├── form_user.php
+├── generate_erd.py
+├── get_calendar_data.php
+├── .gitignore
+├── group_list.php
+├── header.php
+├── import1_data.php
+├── import_data.php
+├── index.html
+├── index.php
+├── insert_group.php
+├── insert_room.php
+├── insert_schedule.php
+├── insert_subject.php
+├── insert_user.php
+├── list_teachers.php
+├── login.php
+├── logout.php
+├── manage_scheduler1.php
+├── manage_scheduler.php
+├── monitoring.py
+├── notification.php
+├── notifications1.php
+├── notifications.php
+├── package.json
+├── package-lock.json
+├── register.php
+├── reset_db.php
+├── SchedulePermuter.php
+├── schema.sql
+├── security_layer.py
+├── sidebar.php
+├── STRUCTURE.md
+├── test_connection.php
+├── test.php
+├── test_php.php
+├── test_setup.py
+├── view_room_assignments.php
+├── view_teacher_room_assignments.php
+├── view_teacher_subjects.php
+└── whoami.php
+
+1 directory, 76 files
+```
